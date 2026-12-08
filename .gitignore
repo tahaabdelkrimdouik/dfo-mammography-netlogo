@@ -1,0 +1,4 @@
+# Mammogram images are not distributed with this repository
+*.png
+*.jpg
+!docs/*.png
